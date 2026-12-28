@@ -21,6 +21,7 @@ This project documents the osTicket staff dashboard, creation of a Printer test 
 ### O10 — O10 test ticket created
 
 <img width="1848" height="913" alt="10-osticket-created" src="https://github.com/user-attachments/assets/24aa75aa-0b34-4119-bcd4-d93175347d0a" />
+<img width="960" height="564" alt="Screenshot 2026-12-09 192935" src="https://github.com/user-attachments/assets/87f8c3bb-e007-4209-a90c-f7bfb451f512" />
 
 
 ### O11 — O11 open ticket queue
