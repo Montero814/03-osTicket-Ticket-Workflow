@@ -4,7 +4,7 @@
 
 ## Project summary
 
-This project documents the osTicket staff dashboard, creation of a Printer test ticket and confirmation that the ticket appears in the Open queue. The available screenshots demonstrate ticket creation and queue verification. They do not show assignment, staff reply or closure, so this portfolio does not claim those lifecycle stages.
+This project documents the osTicket staff dashboard, creation of a Printer test ticket and confirmation that the ticket appears in the Open queue. The available screenshots demonstrate ticket creation and queue verification. 
 
 ## Environment
 
